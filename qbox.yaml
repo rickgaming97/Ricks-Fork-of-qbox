@@ -72,11 +72,6 @@ tasks:
     src: https://github.com/qbox-project/mhacking
 
   - action: download_github
-    dest: ./resources/[standalone]/scully_emotemenu
-    ref: main
-    src: https://github.com/Scullyy/scully_emotemenu
-
-  - action: download_github
     dest: ./resources/[standalone]/ultra-voltlab
     ref: main
     src: https://github.com/ultrahacx/ultra-voltlab
